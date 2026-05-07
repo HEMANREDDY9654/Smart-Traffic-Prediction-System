@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: smart-traffic-prediction
+    env: python
+    buildCommand: pip install -r requirements.txt && python generate_data.py && python -m src.train_models
+    startCommand: streamlit run app.py --server.port=$PORT --server.address=0.0.0.0 --server.headless=true
+    envVars:
+      - key: OPENWEATHER_API_KEY
+        sync: false
+      - key: GOOGLE_MAPS_API_KEY
+        sync: false

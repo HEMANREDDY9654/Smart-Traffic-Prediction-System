@@ -1,0 +1,11 @@
+location,latitude,longitude,base_volume
+Downtown,40.7128,-74.006,5500
+Highway_101,40.73,-73.935,7000
+Suburb_East,40.6892,-73.92,3500
+Industrial_Zone,40.74,-74.03,4000
+Airport_Road,40.6413,-73.7781,4500
+University_Ave,40.7295,-73.9965,3800
+Mall_District,40.758,-73.9855,4200
+Hospital_Blvd,40.7644,-73.9535,3200
+Tech_Park,40.741,-74.0018,4800
+Waterfront_Dr,40.6997,-74.04,3000

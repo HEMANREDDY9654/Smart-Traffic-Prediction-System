@@ -1,0 +1,54 @@
+{
+  "Downtown": [
+    "Highway_101",
+    "University_Ave",
+    "Tech_Park",
+    "Waterfront_Dr"
+  ],
+  "Highway_101": [
+    "Downtown",
+    "Suburb_East",
+    "Airport_Road",
+    "Industrial_Zone"
+  ],
+  "Suburb_East": [
+    "Highway_101",
+    "Mall_District",
+    "Airport_Road"
+  ],
+  "Industrial_Zone": [
+    "Highway_101",
+    "Waterfront_Dr",
+    "Tech_Park"
+  ],
+  "Airport_Road": [
+    "Highway_101",
+    "Suburb_East",
+    "Mall_District"
+  ],
+  "University_Ave": [
+    "Downtown",
+    "Hospital_Blvd",
+    "Tech_Park"
+  ],
+  "Mall_District": [
+    "Suburb_East",
+    "Hospital_Blvd",
+    "Airport_Road"
+  ],
+  "Hospital_Blvd": [
+    "University_Ave",
+    "Mall_District",
+    "Tech_Park"
+  ],
+  "Tech_Park": [
+    "Downtown",
+    "University_Ave",
+    "Industrial_Zone",
+    "Hospital_Blvd"
+  ],
+  "Waterfront_Dr": [
+    "Downtown",
+    "Industrial_Zone"
+  ]
+}
